@@ -1,6 +1,6 @@
 # This file is auto-generated and updated by a GitHub Action.
 # Do not edit manually.
-# Auto-generated on: 2026-12-29T08:52:53.293856
+# Auto-generated on: 2027-01-01T08:57:22.663911
 
 %global _waydroid_image_dir %{_datadir}/waydroid-extra/images
 
